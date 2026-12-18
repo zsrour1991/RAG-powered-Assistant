@@ -1,0 +1,57 @@
+NOVATECH SOLUTIONS - IT KNOWLEDGE BASE Fictional sample data for RAG evaluation.
+
+1.  Help desk and ticket submission
+
+The IT help desk operates Monday through Friday, 8 AM to 6 PM. Employees should email support@example.com to submit a ticket. Include the device asset tag, operating system, error message, business impact and steps already attempted. Each ticket receives a unique reference number. Employees can request a status update after the target response time has passed. The help desk closes tickets after the employee confirms resolution or after three business days without a reply.
+
+2.  Incident priorities and escalation
+
+Critical incidents have a target initial response time of 30 minutes. High-priority incidents have a target of 2 hours. Normal requests have a target of 1 business day. Low-priority requests have a target of 3 business days. A critical incident affects a production service or multiple departments; a high incident blocks a single employee from essential work. Critical incidents are escalated to the duty engineer immediately. Status updates are issued every 60 minutes during a critical incident. These targets are initial response times, not guaranteed resolution times.
+
+3.  Password and authentication policy
+
+Passwords must contain at least 14 characters. Multi-factor authentication is mandatory for all employee accounts. Password reset requests require identity verification. Employees must not reuse company passwords on personal websites. Approved password managers may generate and store unique passwords. Recovery codes should be stored in an approved secure vault. Accounts are temporarily locked for 15 minutes after five failed login attempts. Suspected credential exposure must be reported to IT immediately.
+
+4.  Equipment replacement and loans
+
+Company laptops are normally replaced every 4 years. Employees must return their old laptop before receiving a replacement. Headsets are replaced every two years or when defective. Loaner laptops are available for up to 10 business days during repairs. Employees must report lost or stolen equipment within one hour of discovery. IT records each device using an asset tag and serial number. Personal accessories are not covered by the company equipment warranty. New employees receive a company laptop and headset.
+
+5.  Software installation and licensing
+
+Only approved software may be installed on company devices. Requests for new software must include a business justification, vendor name and estimated cost. IT reviews standard requests within three business days. Security review is required for software that accesses customer data. Software subscriptions above USD 250 require manager approval, and purchases above USD 1,000 also require Finance approval under the expense policy. License assignments are reviewed every quarter. Unused licenses may be reclaimed after 60 days of inactivity.
+
+6.  Network and remote access
+
+Remote access to internal services requires the company VPN and multi-factor authentication. Public Wi-Fi may be used only with the VPN enabled. VPN sessions expire after eight hours and require reauthentication. Guest Wi-Fi is separated from the corporate network. Employees should not connect unauthorized routers or access points to office networks. Network access requests for contractors require a sponsor and an expiration date no later than 90 days after approval.
+
+7.  Data classification and storage
+
+Information is classified as Public, Internal, Confidential or Restricted. Public information may be shared externally after approval. Internal information is intended for employees. Confidential information includes contracts and customer records. Restricted information includes credentials and encryption keys. Confidential and Restricted files must be stored in approved encrypted systems. Employees must not transfer company records to personal cloud accounts. Data classification labels should be applied before sharing documents.
+
+8.  Backup and recovery
+
+Production databases receive daily encrypted backups at 2 AM UTC. Daily backups are retained for 30 days and monthly backups for 12 months. Recovery tests are performed quarterly. The target recovery point objective for the primary customer platform is 24 hours, and the target recovery time objective is four hours. Employee project files should be stored in approved shared drives rather than only on laptop disks. Restore requests must identify the file or database and the approximate date of the desired version.
+
+9.  Security incidents and phishing
+
+Suspicious emails should be reported using the phishing report button. Employees must not open suspicious attachments or forward them to colleagues. Suspected security incidents should be reported within one hour of discovery. The security team acknowledges critical security reports within 30 minutes. Employees should preserve relevant evidence and follow IT instructions. Security awareness training is mandatory every six months. Simulated phishing exercises are conducted quarterly.
+
+10. Access requests and offboarding
+
+Access requests must identify the application, required role, business justification and approving manager. Standard access requests are processed within two business days after approval. Privileged access requires security approval and expires after 30 days unless renewed. Access reviews occur quarterly. For departing employees, IT disables access at 5 PM on the final working day unless People Operations requests an earlier time. Equipment return is recorded in the asset register.
+
+11. Maintenance and updates
+
+Routine maintenance occurs on the first Sunday of each month between 1 AM and 4 AM UTC. Planned downtime is announced at least 72 hours in advance. Critical security patches should be installed within 48 hours of approval; standard updates within 14 days. Employees should restart their laptops at least once per week. Production changes require a documented rollback plan and approval from the service owner. Emergency changes are reviewed on the next business day.
+
+12. Engineering environments and deployment
+
+Engineering uses separate development, staging and production environments. Production access is limited to authorized engineers. Every code change requires at least one peer review and passing automated tests before merging. Deployments normally occur Tuesday through Thursday between 10 AM and 3 PM local office time. A failed deployment must be rolled back if the service cannot be stabilized within 15 minutes. Release notes must identify the version, changes, known issues and rollback procedure.
+
+13. Mobile device and email policy
+
+Company email on personal phones requires device encryption, a screen lock and approved mobile management controls. Screens lock automatically after five minutes of inactivity. Email attachments above 25 MB should be shared using approved file links. External sharing links expire after seven days by default. Employees must report a lost phone with company access within one hour. IT may revoke corporate access from a lost device to protect company information.
+
+14. Service catalog and support reporting
+
+The standard service catalog includes laptop setup, account creation, password reset, VPN access, software installation, equipment repair and shared-drive access. IT publishes a monthly service report containing ticket volume, first-response compliance and customer satisfaction. The target satisfaction score is 90 percent. The target first-response compliance is 95 percent. Repeated incidents are reviewed monthly to identify root causes. Employees can submit improvement suggestions through the support portal.

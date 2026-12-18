@@ -1,0 +1,35 @@
+# Jupyter Notebook
+jupyter
+ipykernel
+ipywidgets
+
+# Document Loading
+pymupdf
+
+# RAG Framework
+langchain
+langchain-core
+langchain-community
+langchain-text-splitters
+
+# Hugging Face Embeddings
+sentence-transformers
+langchain-huggingface
+
+# Vector Store
+faiss-cpu
+
+# OpenAI
+openai
+langchain-openai
+
+# Environment Variables
+python-dotenv
+
+# Data Analysis and Evaluation
+numpy
+pandas
+matplotlib
+
+# User Interface
+streamlit
